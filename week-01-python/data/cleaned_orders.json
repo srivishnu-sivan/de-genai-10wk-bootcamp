@@ -1,0 +1,12 @@
+[
+  {
+    "order_id": "ORD-101",
+    "customer": "Rahul Sharma",
+    "amount": 1499.5
+  },
+  {
+    "order_id": "ORD-105",
+    "customer": "Unknown",
+    "amount": 850.0
+  }
+]
